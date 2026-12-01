@@ -17,7 +17,8 @@
   .featured{display:grid;grid-template-columns:1fr;gap:32px}
   @media (min-width:800px){.featured{grid-template-columns:1fr 1fr}}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
-  .shorts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,260px));gap:24px}
+  .shorts{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  @media (min-width:800px){.shorts{grid-template-columns:repeat(4,1fr)}}
   .card p{margin:4px 0;color:#ccc;font-size:.95rem}
   .card strong{display:block;margin-top:4px}
   footer{padding-bottom:48px}
@@ -100,6 +101,16 @@
       <div class="video-short"><iframe src="https://www.youtube.com/embed/mFsVuO5wgqE" title="Cars, Boats and BBQ: Raising $4,300+ at Rods and Ribs 2026!" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
       <strong>Cars, Boats &amp; BBQ: Raising $4,300+ at Rods and Ribs 2026!</strong>
       <p>Event promo for a CCT Automotive Folds of Honor BBQ.</p>
+    </div>
+    <div class="card">
+      <div class="video-short"><iframe src="https://www.youtube.com/embed/EBAOrNr6wSo" title="Donald Trump vs. South Park: The Streisand Effect" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <strong>Donald Trump vs. South Park: The Streisand Effect</strong>
+      <p>Comedy news Short for my show, No News Is News.</p>
+    </div>
+    <div class="card">
+      <div class="video-short"><iframe src="https://www.youtube.com/embed/1DtcfREayN8" title="How to Protect Matte Paint (Without Changing the Color!)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <strong>How to Protect Matte Paint (Without Changing the Color!)</strong>
+      <p>Service explainer for CCT Auto Protection Studio.</p>
     </div>
   </div>
 </section>
